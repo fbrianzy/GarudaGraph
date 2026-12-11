@@ -1,6 +1,6 @@
 # Prediksi Status Starter Timnas Indonesia dengan GNN (Studi Kasus Marselino Ferdinan)
 
-Proyek UAS Graf Sains Data. Status: **feasibility study selesai**, proposal belum dibuat. Ringkasan hasil dan keputusan ada di `feasibility_report.md`, sedangkan daftar tugas tercatat di `docs/STATUS.md`.
+Proyek UAS Graf Sains Data. Notebook 01 sampai 04 sudah lengkap di repo ini. Notebook 05 (Neo4j) bersifat opsional dan belum diunggah.
 
 Dokumentasi ini merangkum seluruh alur kerja proyek mulai dari akuisisi data FIFA Match Centre, eksplorasi dan pembagian data kronologis, pemodelan knowledge graph dan graf temporal co-starting, eksperimen model (Heuristik, MLP, dan GCN beserta *ablation*), hingga integrasi database graf Neo4j.
 
@@ -49,7 +49,7 @@ Tugas yang dikerjakan adalah **binary node classification pada graf temporal**: 
 
 ---
 
-## 3. EDA, Cold Start, dan Split Kronologis (`notebooks/02_...`)
+## 3. EDA dan Cold Start (`notebooks/02_...`), Split Kronologis (`notebooks/03_...`)
 
 ### Dinamika Skuad dan Pergantian Pelatih
 - **Pelatih:** Shin Tae-yong melatih 18 laga pertama (Okt 2023 – Nov 2024) dan Patrick Kluivert melatih 6 laga terakhir (Mar – Okt 2025), sehingga Kualifikasi Ronde 3 terbagi ke dua era pelatih.
@@ -137,7 +137,7 @@ Model yang dibandingkan adalah **Heuristik** (`prior_start_rate`, disertai *sani
 
 ---
 
-## 6. Integrasi Knowledge Graph ke Neo4j (`notebooks/05_...`)
+## 6. Integrasi Knowledge Graph ke Neo4j (`notebooks/05_...`, opsional, belum ada di repo ini)
 
 Notebook 05 memuat `kg_triples.csv` ke Neo4j Community (versi teruji 5.26.34) khusus untuk **penyimpanan, audit, dan eksplorasi query Cypher** (bukan input training GNN agar tidak terjadi leakage).
 
@@ -190,11 +190,10 @@ Notebook 05 memuat `kg_triples.csv` ke Neo4j Community (versi teruji 5.26.34) kh
 
 ```text
 notebooks/
-  01_*.ipynb            Akuisisi data FIFA Match Centre, resolusi ID, validasi, audit pilot AFC
-  02_*.ipynb            Preprocessing, EDA, analisis cold start, penetapan split kronologis
-  03_*.ipynb            Knowledge graph (kg_triples), snapshot temporal, tes anti-leakage, visualisasi graf
-  04_*.ipynb            Eksperimen Heuristik, MLP, GCN (beserta ablation), bootstrap CI, analisis Marselino
-  05_*.ipynb            Integrasi knowledge graph ke Neo4j, validasi, dan query Cypher
+  01_DataAcquisition_Timnas.ipynb   Akuisisi data FIFA Match Centre, resolusi ID, validasi, audit pilot AFC
+  02_EDA.ipynb                      EDA dan analisis cold start (tanpa split)
+  03_Knowledge_Graph.ipynb          Split kronologis, knowledge graph, snapshot temporal + 14 fitur, tes anti-leakage
+  04_Modeling_Evaluation.ipynb      Heuristik, MLP, GCN weighted, eksperimen tambahan, bootstrap CI, analisis Marselino
 
 data/
   pilot/                timnas_pilot_afc.csv (transkripsi manual PDF AFC, khusus audit)
@@ -204,21 +203,17 @@ data/
   metadata/             source_manifest.csv, rejected_matches.csv, player_aliases.csv,
                         audit_pilot_afc_vs_fifa.csv, split_manifest.csv
 
-outputs/
-  figures/              02_komposisi_roster.png, 02_marselino_status.png, 03_ontologi_kg.png,
-                        03_statistik_snapshot.png, 03_heatmap_jpn_2024.png,
-                        03_ego_marselino_radial.png, 03_bar_costarting_marselino.png,
-                        04_perbandingan_model.png, 04_confusion_matrix.png,
-                        04_marselino_test_scores.png
-  metrics/              graph_stats_per_snapshot.csv, marselino_costarting.csv,
-                        test_metrics_per_seed.csv, test_metrics_summary.csv,
-                        training_history.csv, bootstrap_ci_macro_f1.csv,
-                        neo4j_top_pasangan_costarting.csv
-  predictions/          test_predictions_seed0.csv, marselino_test.csv
-  checkpoints/          Bobot model PyTorch per seed (masuk .gitignore, tidak dibagikan)
-
-docs/                   neo4j_queries.cypher
-feasibility_report.md   Ringkasan hasil studi kelayakan dan keputusan desain
+figures/                komposisi_roster.png, marselino_status.png (02); ontologi_kg.png,
+                        statistik_snapshot.png, heatmap_jpn_2024.png, ego_marselino_radial.png,
+                        bar_costarting_marselino.png (03); perbandingan_model.png,
+                        perbandingan_semua_model.png, confusion_matrix.png,
+                        marselino_test_scores.png (04)
+measure/                graph_stats_per_snapshot.csv, marselino_costarting.csv (03);
+                        test_metrics_summary.csv, test_metrics_per_seed.csv,
+                        test_metrics_tambahan.csv, training_history.csv,
+                        bootstrap_ci_macro_f1.csv (04)
+  predictions/          test_predictions_seed0.csv, marselino_test.csv (04)
+checkpoints/            Bobot model PyTorch per seed (dibuat notebook 04)
 ```
 
 ---
@@ -230,14 +225,16 @@ feasibility_report.md   Ringkasan hasil studi kelayakan dan keputusan desain
 - Pustaka teruji: `pandas 2.2.1`, `numpy 1.26.4`, `networkx 3.4.2`, `matplotlib 3.7.5`, `scikit-learn 1.6.1`, `torch 2.6.0`, `torch-geometric 2.6.1`, `requests 2.32.5`, `neo4j 6.4.1`.
 
 ### Langkah Eksekusi
-1. Instal dependensi:
+1. Instal dependensi (pakai [uv](https://docs.astral.sh/uv/)):
    ```bash
-   pip install -r requirements.txt
+   uv venv --python 3.11
+   uv pip install -r requirements.txt
    ```
+   Versi torch berpengaruh ke hasil GCN. Angka di README ini berasal dari torch 2.6.0.
 2. Jalankan notebook di folder `notebooks/` secara berurutan dari **01 sampai 04**:
    - Notebook 01 akan mengambil data dari API FIFA apabila `data/raw/fifa/` masih kosong (butuh internet, sekitar 2 menit dengan jeda 4 detik per request).
    - Notebook 04 melatih seluruh model pada CPU dalam beberapa menit.
-3. Jalankan **Notebook 05 (opsional, butuh Docker & Neo4j)**:
+3. **Notebook 05 (opsional, butuh Docker & Neo4j, belum ada di repo ini)**:
    - Salin `.env.example` menjadi `.env` di root proyek dan isi kredensial (file `.env` masuk `.gitignore`):
      ```env
      NEO4J_URI=bolt://localhost:7687
@@ -268,5 +265,5 @@ feasibility_report.md   Ringkasan hasil studi kelayakan dan keputusan desain
 
 ### Daftar Tugas yang Belum Dikerjakan
 - Pengecekan kebaruan topik di repositori kompetisi.
-- Penyusunan proposal, laporan kemajuan, `DATA_CARD`, dan `AI_USAGE`.
+- Penyusunan laporan kemajuan, laporan akhir, `DATA_CARD`, dan `AI_USAGE`.
 - Persetujuan judul dan sumber data FIFA oleh dosen, pelengkapan identitas anggota, repositori GitHub, serta formulir penggunaan AI.
