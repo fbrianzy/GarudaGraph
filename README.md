@@ -1,4 +1,4 @@
-# Prediksi Status Starter Timnas Indonesia dengan GNN (Studi Kasus Marselino Ferdinan)
+# Prediksi Status Starter Pemain Timnas Indonesia Menggunakan Graph Convolutional Network Berbasis Graf Co-Starting Temporal: Studi Kasus Marselino Ferdinan
 
 Proyek UAS Graf Sains Data. Notebook 01 sampai 04 sudah lengkap di repo ini. Notebook 05 (Neo4j) bersifat opsional dan belum diunggah.
 
