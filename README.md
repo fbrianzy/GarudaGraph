@@ -2,7 +2,7 @@
 
 Proyek UAS Graf Sains Data. Status: **feasibility study selesai**, proposal belum dibuat. Ringkasan hasil dan keputusan ada di `feasibility_report.md`, sedangkan daftar tugas tercatat di `docs/STATUS.md`.
 
-Dokumentasi ini merangkum seluruh alur kerja proyek mulai dari akuisisi data FIFA Match Centre, eksplorasi dan pembagian data kronologis, pemodelan knowledge graph dan graf temporal co-starting, eksperimen model (Baseline, MLP, GCN, GraphSAGE, dan ablation), hingga integrasi database graf Neo4j.
+Dokumentasi ini merangkum seluruh alur kerja proyek mulai dari akuisisi data FIFA Match Centre, eksplorasi dan pembagian data kronologis, pemodelan knowledge graph dan graf temporal co-starting, eksperimen model (Heuristik, MLP, dan GCN beserta *ablation*), hingga integrasi database graf Neo4j.
 
 ---
 
@@ -14,7 +14,7 @@ Tugas yang dikerjakan adalah **binary node classification pada graf temporal**: 
 - **Sisi (edge):** pasangan pemain yang pernah sama-sama menjadi starter pada laga-laga sebelum $t$.
 - **Bobot sisi:** jumlah laga sebelumnya saat kedua pemain menjadi starter bersama, yaitu $w_{ij}(t) = |\{s < t : i, j \text{ starter di } s\}|$.
 
-**Pertanyaan utama:** apakah struktur jaringan *co-starting* (lewat GNN) membantu memprediksi status starter dibanding riwayat individu pemain saja (heuristik dan MLP), khususnya pada studi kasus Marselino Ferdinan?
+**Pertanyaan utama:** apakah struktur jaringan *co-starting* (lewat GCN) membantu memprediksi status starter dibanding riwayat individu pemain saja (Heuristik dan MLP), khususnya pada studi kasus Marselino Ferdinan?
 
 ---
 
@@ -101,9 +101,11 @@ Menghasilkan **551 baris node** dan **2.735 baris edge tak berarah** di seluruh 
 
 ## 5. Eksperimen Model dan Hasil (`notebooks/04_...`)
 
-### Protokol Pelatihan dan Evaluasi
+### Model dan Protokol Pelatihan
+Model yang dibandingkan adalah **Heuristik** (`prior_start_rate`, disertai *sanity check* kelas mayoritas), **MLP**, dan **GCN** (termasuk varian *ablation* GCN unweighted dan GCN tanpa edge).
+
 - **Pencegahan leakage:** `StandardScaler` di-fit hanya pada data train. Snapshot test memakai skema *walk-forward* (riwayat laga test yang sudah lewat boleh memperbarui fitur/edge laga berikutnya tanpa melatih ulang bobot model).
-- **Arsitektur setara:** 2 lapis transformasi (`Linear` / `GCNConv` / `SAGEConv`) dengan 32 unit tersembunyi, ReLU, dropout 0,3, dan 1 logit output. Optimizer Adam (`lr = 0.01`, `weight_decay = 5e-4`), early stopping berdasarkan validation loss (`patience = 30`), threshold dipilih dari Macro F1 validation.
+- **Arsitektur setara:** 2 lapis transformasi (`Linear` untuk MLP / `GCNConv` untuk GCN) dengan 32 unit tersembunyi, ReLU, dropout 0,3, dan 1 logit output. Optimizer Adam (`lr = 0.01`, `weight_decay = 5e-4`), early stopping berdasarkan validation loss (`patience = 30`), threshold dipilih dari Macro F1 validation.
 - **Reproduksibilitas:** seluruh model saraf dijalankan pada **5 seed (0–4)** dan dilaporkan rata-rata $\pm$ simpangan baku.
 
 ### Hasil pada 8 Laga Test (184 Observasi: 96 Non-starter, 88 Starter)
@@ -114,27 +116,24 @@ Menghasilkan **551 baris node** dan **2.735 baris edge tak berarah** di seluruh 
 | **Heuristik (`prior_start_rate`)** | **0,701** | **0,701** | 0,715 | 0,670 | **0,709** | 0,693 |
 | Ablation: GCN tanpa edge | 0,688 $\pm$ 0,024 | 0,689 $\pm$ 0,023 | **0,750 $\pm$ 0,011** | 0,693 $\pm$ 0,008 | 0,667 $\pm$ 0,034 | **0,708 $\pm$ 0,016** |
 | MLP | 0,673 $\pm$ 0,016 | 0,675 $\pm$ 0,015 | 0,738 $\pm$ 0,010 | 0,698 $\pm$ 0,006 | 0,651 $\pm$ 0,032 | 0,694 $\pm$ 0,013 |
-| GraphSAGE (unweighted) | 0,650 $\pm$ 0,054 | 0,662 $\pm$ 0,043 | 0,740 $\pm$ 0,016 | 0,673 $\pm$ 0,020 | 0,669 $\pm$ 0,099 | 0,630 $\pm$ 0,084 |
 | GCN weighted | 0,625 $\pm$ 0,076 | 0,643 $\pm$ 0,055 | 0,721 $\pm$ 0,025 | **0,702 $\pm$ 0,026** | 0,667 $\pm$ 0,048 | 0,583 $\pm$ 0,159 |
 | Ablation: GCN unweighted | 0,524 $\pm$ 0,095 | 0,575 $\pm$ 0,052 | 0,684 $\pm$ 0,020 | 0,682 $\pm$ 0,025 | 0,626 $\pm$ 0,056 | 0,422 $\pm$ 0,242 |
 
 *\*Untuk baseline mayoritas, ROC-AUC dan Precision@11 tidak bermakna karena skor konstan.*
 
 ### Interval Kepercayaan Bootstrap 95% (2.000 Resampling per Laga Test, Seed 0)
-- **Heuristik:** 0,701 `[0,619 – 0,782]`
-- **GraphSAGE (unweighted):** 0,699 `[0,630 – 0,774]`
+- **Heuristik (`prior_start_rate`):** 0,701 `[0,619 – 0,782]`
 - **MLP:** 0,665 `[0,593 – 0,738]`
 - **GCN weighted:** 0,514 `[0,428 – 0,603]`
 
 ### Ringkasan Temuan Eksperimen
-1. **Belum ada model yang melampaui heuristik** pada Macro F1 (0,701), dan interval bootstrap antarmodel tumpang tindih lebar karena jumlah laga test kecil (8 laga).
+1. **Belum ada model yang melampaui heuristik** pada Macro F1 (0,701), dan interval bootstrap antara heuristik dan MLP saling tumpang tindih lebar karena jumlah laga test kecil (8 laga).
 2. **Struktur graf belum terbukti membantu:** menghapus seluruh edge (*GCN tanpa edge*) justru meningkatkan Macro F1 dibanding *GCN weighted*. Homophily yang lemah (0,09 di atas acak), rotasi skuad di era Kluivert, serta ukuran validation yang kecil (4 laga) membuat agregasi tetangga dan pemilihan threshold kurang stabil.
 3. **Peringkat skor (tanpa threshold):** pada Precision@11, *GCN weighted* (0,702) dan *MLP* (0,698) sedikit di atas heuristik (0,670).
 4. **Analisis Marselino (5 laga test: 3 starter, 2 non-starter):**
    - **Heuristik (3/5 benar):** selalu menebak starter, salah di dua laga melawan Jepang.
    - **MLP (3/5 benar):** benar di Jepang 2024, Australia, dan Bahrain; salah di Arab Saudi dan Jepang 2025.
    - **GCN weighted (3/5 benar):** benar di kedua laga Jepang dan Arab Saudi; salah di Australia dan Bahrain.
-   - **GraphSAGE (2/5 benar):** hanya benar di kedua laga Jepang.
 
 ---
 
@@ -194,7 +193,7 @@ notebooks/
   01_*.ipynb            Akuisisi data FIFA Match Centre, resolusi ID, validasi, audit pilot AFC
   02_*.ipynb            Preprocessing, EDA, analisis cold start, penetapan split kronologis
   03_*.ipynb            Knowledge graph (kg_triples), snapshot temporal, tes anti-leakage, visualisasi graf
-  04_*.ipynb            Eksperimen Baseline, MLP, GCN, GraphSAGE, ablation, bootstrap CI, analisis Marselino
+  04_*.ipynb            Eksperimen Heuristik, MLP, GCN (beserta ablation), bootstrap CI, analisis Marselino
   05_*.ipynb            Integrasi knowledge graph ke Neo4j, validasi, dan query Cypher
 
 data/
