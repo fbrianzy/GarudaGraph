@@ -1,0 +1,552 @@
+match_id,match_date,competition,stage,opponent,player_id,player_name,shirt_number,position_fifa,starter,appeared_as_sub,coach,acquisition
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431343,Nadeo Winata,1,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475460,Elkan Baggott,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475462,Sandy Walsh,6,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475595,Dimas Drajad,9,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475594,Dendy Sulistyawan,11,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431344,Pratama Arhan,12,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431684,Asnawi Mangkualam,14,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,476291,Hokky Caraka,16,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475589,Saddil Ramdani,17,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475590,Marc Klok,23,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,476290,Dzaky Asraf,2,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,476289,Wahyu Prasetyo,3,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475593,Arkhan Fikri,7,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431204,Witan Sulaeman,8,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431345,Egy Maulana Vikri,10,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431342,Rachmat Irianto,13,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475465,Ricky Kambuaya,15,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475596,Ramadhan Sananta,18,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,476288,Fachruddin Aryanto,19,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475464,Shayne Pattynama,20,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475458,Ernando Ari,21,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475457,Syahrul Trisna,22,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475459,Rizky Ridho,5,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475462,Sandy Walsh,6,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431204,Witan Sulaeman,8,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431345,Egy Maulana Vikri,10,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475594,Dendy Sulistyawan,11,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431342,Rachmat Irianto,13,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475465,Ricky Kambuaya,15,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,476291,Hokky Caraka,16,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,476288,Fachruddin Aryanto,19,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475464,Shayne Pattynama,20,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475458,Ernando Ari,21,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431343,Nadeo Winata,1,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,476290,Dzaky Asraf,2,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,476289,Wahyu Prasetyo,3,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475461,Edo Febriansah,4,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475593,Arkhan Fikri,7,unknown,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475597,Rafael Struick,9,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431344,Pratama Arhan,12,unknown,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,431684,Asnawi Mangkualam,14,unknown,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475589,Saddil Ramdani,17,unknown,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475596,Ramadhan Sananta,18,unknown,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475457,Syahrul Trisna,22,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,BRU,475590,Marc Klok,23,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,431343,Nadeo Winata,1,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475460,Elkan Baggott,3,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,314288,Jordi Amat,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475595,Dimas Drajad,9,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,478888,Adam Alis,10,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475594,Dendy Sulistyawan,11,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,431684,Asnawi Mangkualam,14,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475465,Ricky Kambuaya,15,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475464,Shayne Pattynama,20,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475590,Marc Klok,23,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475593,Arkhan Fikri,2,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475462,Sandy Walsh,6,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475597,Rafael Struick,7,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,431204,Witan Sulaeman,8,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,431344,Pratama Arhan,12,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,431342,Rachmat Irianto,13,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,476291,Hokky Caraka,16,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475589,Saddil Ramdani,17,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475596,Ramadhan Sananta,18,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,476289,Wahyu Prasetyo,19,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475458,Ernando Ari,21,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,478891,Muhammad Riyandi,22,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475460,Elkan Baggott,3,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,314288,Jordi Amat,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475462,Sandy Walsh,6,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475597,Rafael Struick,9,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,431342,Rachmat Irianto,13,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,431684,Asnawi Mangkualam,14,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475465,Ricky Kambuaya,15,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475589,Saddil Ramdani,17,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475464,Shayne Pattynama,20,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475458,Ernando Ari,21,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,431343,Nadeo Winata,1,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475461,Edo Febriansah,2,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475593,Arkhan Fikri,7,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,431204,Witan Sulaeman,8,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475596,Ramadhan Sananta,10,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475594,Dendy Sulistyawan,11,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,431344,Pratama Arhan,12,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,476291,Hokky Caraka,16,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,478888,Adam Alis,18,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,476289,Wahyu Prasetyo,19,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,478891,Muhammad Riyandi,22,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475590,Marc Klok,23,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,481177,Yakob Sayuri,2,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,475460,Elkan Baggott,3,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,314288,Jordi Amat,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,475591,Marselino Ferdinan,7,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,475597,Rafael Struick,11,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,431344,Pratama Arhan,12,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,431684,Asnawi Mangkualam,14,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,475458,Ernando Ari,21,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,481179,Ivar Jenner,24,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,481178,Justin Hubner,25,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,478891,Muhammad Riyandi,1,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,475462,Sandy Walsh,6,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,431204,Witan Sulaeman,8,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,475595,Dimas Drajad,9,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,431345,Egy Maulana Vikri,10,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,475461,Edo Febriansah,13,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,475465,Ricky Kambuaya,15,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,476291,Hokky Caraka,16,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,478888,Adam Alis,17,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,476289,Wahyu Prasetyo,19,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,475590,Marc Klok,23,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,IRQ,431343,Nadeo Winata,26,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,481177,Yakob Sayuri,2,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,314288,Jordi Amat,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,475462,Sandy Walsh,6,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,475591,Marselino Ferdinan,7,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,431345,Egy Maulana Vikri,10,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,475597,Rafael Struick,11,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,431344,Pratama Arhan,12,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,431684,Asnawi Mangkualam,14,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,475458,Ernando Ari,21,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,481179,Ivar Jenner,24,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,481178,Justin Hubner,25,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,478891,Muhammad Riyandi,1,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,475460,Elkan Baggott,3,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,475459,Rizky Ridho,5,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,431204,Witan Sulaeman,8,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,475461,Edo Febriansah,13,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,475465,Ricky Kambuaya,15,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,476291,Hokky Caraka,16,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,478888,Adam Alis,17,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,476289,Wahyu Prasetyo,19,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,475464,Shayne Pattynama,20,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,475590,Marc Klok,23,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,VIE,431343,Nadeo Winata,26,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,481177,Yakob Sayuri,2,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,314288,Jordi Amat,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,475462,Sandy Walsh,6,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,475591,Marselino Ferdinan,7,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,431345,Egy Maulana Vikri,10,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,475597,Rafael Struick,11,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,431344,Pratama Arhan,12,unknown,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,475458,Ernando Ari,21,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,481179,Ivar Jenner,24,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,481178,Justin Hubner,25,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,478891,Muhammad Riyandi,1,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,475460,Elkan Baggott,3,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,431204,Witan Sulaeman,8,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,431684,Asnawi Mangkualam,14,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,475465,Ricky Kambuaya,15,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,476291,Hokky Caraka,16,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,478888,Adam Alis,17,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,476289,Wahyu Prasetyo,19,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,475464,Shayne Pattynama,20,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,475594,Dendy Sulistyawan,22,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,475590,Marc Klok,23,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,JPN,431343,Nadeo Winata,26,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,481177,Yakob Sayuri,2,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,475460,Elkan Baggott,3,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,314288,Jordi Amat,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,475462,Sandy Walsh,6,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,475591,Marselino Ferdinan,7,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,475597,Rafael Struick,11,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,431684,Asnawi Mangkualam,14,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,475464,Shayne Pattynama,20,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,475458,Ernando Ari,21,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,481179,Ivar Jenner,24,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,481178,Justin Hubner,25,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,478891,Muhammad Riyandi,1,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,475459,Rizky Ridho,5,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,431204,Witan Sulaeman,8,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,475595,Dimas Drajad,9,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,431345,Egy Maulana Vikri,10,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,431344,Pratama Arhan,12,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,475465,Ricky Kambuaya,15,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,476291,Hokky Caraka,16,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,478888,Adam Alis,17,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,476289,Wahyu Prasetyo,19,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,475590,Marc Klok,23,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,AUS,431343,Nadeo Winata,26,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,481177,Yakob Sayuri,2,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,482643,Jay Idzes,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475591,Marselino Ferdinan,7,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,431204,Witan Sulaeman,8,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475597,Rafael Struick,11,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,482644,Nathan Tjoe-A-On,14,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,481179,Ivar Jenner,17,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,481178,Justin Hubner,18,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,476291,Hokky Caraka,20,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,482642,Adi Satryo,21,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,478891,Muhammad Riyandi,1,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,476289,Wahyu Prasetyo,3,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475462,Sandy Walsh,6,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475595,Dimas Drajad,9,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,431345,Egy Maulana Vikri,10,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,431344,Pratama Arhan,12,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475461,Edo Febriansah,13,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475465,Ricky Kambuaya,15,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475593,Arkhan Fikri,16,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475596,Ramadhan Sananta,19,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,431343,Nadeo Winata,22,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475590,Marc Klok,23,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,482643,Jay Idzes,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,482644,Nathan Tjoe-A-On,6,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475591,Marselino Ferdinan,7,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,431204,Witan Sulaeman,8,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,478683,Ragnar Oratmangun,11,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,431684,Asnawi Mangkualam,14,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,336089,Thom Haye,19,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,476291,Hokky Caraka,20,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475458,Ernando Ari,22,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,481178,Justin Hubner,23,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,478891,Muhammad Riyandi,1,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,481177,Yakob Sayuri,2,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,476289,Wahyu Prasetyo,3,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475596,Ramadhan Sananta,9,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,431345,Egy Maulana Vikri,10,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475597,Rafael Struick,12,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,431342,Rachmat Irianto,13,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475465,Ricky Kambuaya,15,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475593,Arkhan Fikri,16,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475461,Edo Febriansah,17,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,483128,Muhammad Ferarri,18,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,VIE,475457,Syahrul Trisna,21,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,314288,Jordi Amat,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475462,Sandy Walsh,6,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475591,Marselino Ferdinan,7,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475597,Rafael Struick,9,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,478683,Ragnar Oratmangun,11,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,336089,Thom Haye,19,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475464,Shayne Pattynama,20,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475458,Ernando Ari,21,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,482644,Nathan Tjoe-A-On,22,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,481178,Justin Hubner,23,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,431343,Nadeo Winata,1,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,481177,Yakob Sayuri,2,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,482643,Jay Idzes,3,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,481179,Ivar Jenner,8,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,431345,Egy Maulana Vikri,10,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,431344,Pratama Arhan,12,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,483128,Muhammad Ferarri,13,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,431684,Asnawi Mangkualam,14,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475465,Ricky Kambuaya,15,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,482642,Adi Satryo,16,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,475595,Dimas Drajad,17,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,IRQ,486663,Malik Risaldi,18,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,482643,Jay Idzes,3,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,486825,Calvin Verdonk,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475591,Marselino Ferdinan,7,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475597,Rafael Struick,9,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,478683,Ragnar Oratmangun,11,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,431684,Asnawi Mangkualam,14,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,336089,Thom Haye,19,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475458,Ernando Ari,21,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,482644,Nathan Tjoe-A-On,22,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,481178,Justin Hubner,23,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,431343,Nadeo Winata,1,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,481177,Yakob Sayuri,2,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475462,Sandy Walsh,6,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,481179,Ivar Jenner,8,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,431345,Egy Maulana Vikri,10,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,431344,Pratama Arhan,12,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,483128,Muhammad Ferarri,13,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,482642,Adi Satryo,16,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475595,Dimas Drajad,17,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,486663,Malik Risaldi,18,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,PHI,475464,Shayne Pattynama,20,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,489536,Maarten Paes,1,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,486825,Calvin Verdonk,2,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,482643,Jay Idzes,3,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475462,Sandy Walsh,6,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,431204,Witan Sulaeman,8,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475597,Rafael Struick,9,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,478683,Ragnar Oratmangun,11,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,481179,Ivar Jenner,18,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,336089,Thom Haye,19,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,482644,Nathan Tjoe-A-On,22,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,476289,Wahyu Prasetyo,4,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475591,Marselino Ferdinan,7,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,431345,Egy Maulana Vikri,10,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,431344,Pratama Arhan,12,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,483128,Muhammad Ferarri,13,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,431684,Asnawi Mangkualam,14,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475465,Ricky Kambuaya,15,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,431343,Nadeo Winata,16,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475596,Ramadhan Sananta,17,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475464,Shayne Pattynama,20,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475458,Ernando Ari,21,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,476291,Hokky Caraka,23,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,489536,Maarten Paes,1,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,486825,Calvin Verdonk,2,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,482643,Jay Idzes,3,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475462,Sandy Walsh,6,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475591,Marselino Ferdinan,7,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475597,Rafael Struick,9,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,478683,Ragnar Oratmangun,11,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,481179,Ivar Jenner,18,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,482644,Nathan Tjoe-A-On,22,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,481178,Justin Hubner,23,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,476289,Wahyu Prasetyo,4,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,431204,Witan Sulaeman,8,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,431345,Egy Maulana Vikri,10,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,431344,Pratama Arhan,12,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,483128,Muhammad Ferarri,13,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,431684,Asnawi Mangkualam,14,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475465,Ricky Kambuaya,15,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,431343,Nadeo Winata,16,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,476291,Hokky Caraka,17,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,336089,Thom Haye,19,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475464,Shayne Pattynama,20,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475458,Ernando Ari,21,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,489536,Maarten Paes,1,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,491104,Mees Hilgers,2,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,482643,Jay Idzes,3,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,314288,Jordi Amat,4,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475462,Sandy Walsh,6,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475597,Rafael Struick,9,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,486663,Malik Risaldi,10,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,478683,Ragnar Oratmangun,11,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,486825,Calvin Verdonk,17,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,481179,Ivar Jenner,18,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,336089,Thom Haye,19,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475459,Rizky Ridho,5,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475591,Marselino Ferdinan,7,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,431204,Witan Sulaeman,8,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,431344,Pratama Arhan,12,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,476289,Wahyu Prasetyo,13,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,431684,Asnawi Mangkualam,14,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475595,Dimas Drajad,15,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,431343,Nadeo Winata,16,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475464,Shayne Pattynama,20,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475458,Ernando Ari,21,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,482644,Nathan Tjoe-A-On,22,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,491105,Eliano Reijnders,23,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,489536,Maarten Paes,1,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,491104,Mees Hilgers,2,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,482643,Jay Idzes,3,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,431204,Witan Sulaeman,8,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475597,Rafael Struick,9,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,478683,Ragnar Oratmangun,11,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,431684,Asnawi Mangkualam,14,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,486825,Calvin Verdonk,17,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,481179,Ivar Jenner,18,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475464,Shayne Pattynama,20,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,482644,Nathan Tjoe-A-On,22,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475465,Ricky Kambuaya,4,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475459,Rizky Ridho,5,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475462,Sandy Walsh,6,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475591,Marselino Ferdinan,7,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,431345,Egy Maulana Vikri,10,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,431344,Pratama Arhan,12,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,476289,Wahyu Prasetyo,13,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475595,Dimas Drajad,15,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,431343,Nadeo Winata,16,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,336089,Thom Haye,19,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475458,Ernando Ari,21,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,486663,Malik Risaldi,23,FW,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,489536,Maarten Paes,1,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,492297,Kevin Diks,2,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,482643,Jay Idzes,3,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475597,Rafael Struick,9,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,478683,Ragnar Oratmangun,11,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,481177,Yakob Sayuri,14,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,486825,Calvin Verdonk,17,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,336089,Thom Haye,19,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,482644,Nathan Tjoe-A-On,22,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,481178,Justin Hubner,23,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,314288,Jordi Amat,4,unknown,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475462,Sandy Walsh,6,unknown,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475591,Marselino Ferdinan,7,unknown,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,431204,Witan Sulaeman,8,unknown,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,431345,Egy Maulana Vikri,10,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,431344,Pratama Arhan,12,unknown,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,483128,Muhammad Ferarri,13,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475465,Ricky Kambuaya,15,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,431343,Nadeo Winata,16,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,476291,Hokky Caraka,18,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475464,Shayne Pattynama,20,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,478891,Muhammad Riyandi,21,unknown,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,489536,Maarten Paes,1,GK,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,482643,Jay Idzes,3,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475459,Rizky Ridho,5,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475462,Sandy Walsh,6,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475591,Marselino Ferdinan,7,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475597,Rafael Struick,9,FW,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,478683,Ragnar Oratmangun,11,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,486825,Calvin Verdonk,17,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,481179,Ivar Jenner,18,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,336089,Thom Haye,19,MF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,481178,Justin Hubner,23,DF,1,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,481177,Yakob Sayuri,2,MF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,314288,Jordi Amat,4,DF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,431204,Witan Sulaeman,8,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,476291,Hokky Caraka,10,FW,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,431344,Pratama Arhan,12,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,483128,Muhammad Ferarri,13,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,491105,Eliano Reijnders,14,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475465,Ricky Kambuaya,15,MF,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,431343,Nadeo Winata,16,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,475464,Shayne Pattynama,20,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,478891,Muhammad Riyandi,21,GK,0,0,Tae-Yong Shin,fifa_api_scraping
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,KSA,482644,Nathan Tjoe-A-On,22,DF,0,1,Tae-Yong Shin,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,489536,Maarten Paes,1,GK,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,491104,Mees Hilgers,2,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,482643,Jay Idzes,3,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475591,Marselino Ferdinan,7,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,492297,Kevin Diks,8,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475597,Rafael Struick,9,FW,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,494432,Ole Romeny,10,FW,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,486825,Calvin Verdonk,17,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,336089,Thom Haye,19,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,494435,Dean James,21,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,482644,Nathan Tjoe-A-On,22,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,314288,Jordi Amat,4,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475459,Rizky Ridho,5,DF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475462,Sandy Walsh,6,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475596,Ramadhan Sananta,11,FW,0,1,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,371217,Emil Audero,12,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,494433,Septian Bagaskara,13,FW,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,494434,Joey Pelupessy,14,MF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475465,Ricky Kambuaya,15,FW,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475458,Ernando Ari,16,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,481179,Ivar Jenner,18,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,475464,Shayne Pattynama,20,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,AUS,491105,Eliano Reijnders,23,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,489536,Maarten Paes,1,GK,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,492297,Kevin Diks,2,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,482643,Jay Idzes,3,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475459,Rizky Ridho,5,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475591,Marselino Ferdinan,7,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,494432,Ole Romeny,10,FW,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,478683,Ragnar Oratmangun,11,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,494434,Joey Pelupessy,14,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,486825,Calvin Verdonk,17,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,336089,Thom Haye,19,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,481178,Justin Hubner,23,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,314288,Jordi Amat,4,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475462,Sandy Walsh,6,DF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,491105,Eliano Reijnders,8,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475597,Rafael Struick,9,FW,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,371217,Emil Audero,12,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475596,Ramadhan Sananta,13,FW,0,1,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475465,Ricky Kambuaya,15,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475458,Ernando Ari,16,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,481179,Ivar Jenner,18,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,475464,Shayne Pattynama,20,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,494435,Dean James,21,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,BHR,482644,Nathan Tjoe-A-On,22,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,482643,Jay Idzes,3,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475459,Rizky Ridho,5,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,431345,Egy Maulana Vikri,7,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,481177,Yakob Sayuri,8,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,494432,Ole Romeny,10,FW,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,371217,Emil Audero,12,GK,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,494434,Joey Pelupessy,14,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475465,Ricky Kambuaya,15,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,486825,Calvin Verdonk,17,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,336089,Thom Haye,19,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,481178,Justin Hubner,23,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,431343,Nadeo Winata,1,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,491104,Mees Hilgers,2,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,492297,Kevin Diks,4,DF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,484221,Beckham Putra,6,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475597,Rafael Struick,9,FW,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475596,Ramadhan Sananta,11,FW,0,1,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475463,Yance Sayuri,13,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,475458,Ernando Ari,16,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,481179,Ivar Jenner,18,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,478902,Stefano Lilipaly,20,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,494435,Dean James,21,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,CHN,482644,Nathan Tjoe-A-On,22,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,491104,Mees Hilgers,2,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,482643,Jay Idzes,3,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,492297,Kevin Diks,4,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,484221,Beckham Putra,6,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,494432,Ole Romeny,10,FW,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,371217,Emil Audero,12,GK,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475463,Yance Sayuri,13,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,494434,Joey Pelupessy,14,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,336089,Thom Haye,19,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,494435,Dean James,21,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,481178,Justin Hubner,23,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,489536,Maarten Paes,1,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,314288,Jordi Amat,5,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475591,Marselino Ferdinan,7,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,481177,Yakob Sayuri,8,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475597,Rafael Struick,9,FW,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,431345,Egy Maulana Vikri,11,MF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475465,Ricky Kambuaya,15,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475458,Ernando Ari,16,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,486825,Calvin Verdonk,17,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,478902,Stefano Lilipaly,18,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,475464,Shayne Pattynama,20,DF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,JPN,482644,Nathan Tjoe-A-On,22,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,489536,Maarten Paes,1,GK,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,492297,Kevin Diks,2,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,482643,Jay Idzes,3,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,484221,Beckham Putra,7,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,506265,Miliano Jonathans,9,FW,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,478683,Ragnar Oratmangun,11,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,494434,Joey Pelupessy,14,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,475465,Ricky Kambuaya,15,FW,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,475590,Marc Klok,18,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,494435,Dean James,21,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,481177,Yakob Sayuri,22,FW,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,475463,Yance Sayuri,4,DF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,475459,Rizky Ridho,5,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,475462,Sandy Walsh,6,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,478902,Stefano Lilipaly,8,FW,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,494432,Ole Romeny,10,FW,0,1,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,475458,Ernando Ari,12,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,506266,Mauro Zijlstra,13,FW,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,431343,Nadeo Winata,16,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,491105,Eliano Reijnders,17,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,336089,Thom Haye,19,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,475464,Shayne Pattynama,20,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,KSA,481178,Justin Hubner,23,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,489536,Maarten Paes,1,GK,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,492297,Kevin Diks,2,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,482643,Jay Idzes,3,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,475459,Rizky Ridho,5,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,506266,Mauro Zijlstra,13,FW,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,494434,Joey Pelupessy,14,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,475465,Ricky Kambuaya,15,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,486825,Calvin Verdonk,17,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,336089,Thom Haye,19,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,494435,Dean James,21,DF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,491105,Eliano Reijnders,23,MF,1,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,314288,Jordi Amat,4,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,475462,Sandy Walsh,6,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,475596,Ramadhan Sananta,7,FW,0,1,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,478902,Stefano Lilipaly,8,MF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,506265,Miliano Jonathans,9,FW,0,1,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,494432,Ole Romeny,10,FW,0,1,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,478683,Ragnar Oratmangun,11,MF,0,1,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,475458,Ernando Ari,12,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,431343,Nadeo Winata,16,GK,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,475590,Marc Klok,18,MF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,475464,Shayne Pattynama,20,DF,0,0,Patrick Kluivert,fifa_api_scraping
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,IRQ,482644,Nathan Tjoe-A-On,22,DF,0,1,Patrick Kluivert,fifa_api_scraping
