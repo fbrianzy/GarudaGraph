@@ -1,0 +1,25 @@
+match_id,match_date,competition,stage,coach,split
+2023-10-12_BRU,2023-10-12,Kualifikasi Piala Dunia 2026,Kualifikasi R1,Tae-Yong Shin,train
+2023-10-17_BRU,2023-10-17,Kualifikasi Piala Dunia 2026,Kualifikasi R1,Tae-Yong Shin,train
+2023-11-16_IRQ,2023-11-16,Kualifikasi Piala Dunia 2026,Kualifikasi R2,Tae-Yong Shin,train
+2023-11-21_PHI,2023-11-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,Tae-Yong Shin,train
+2024-01-15_IRQ,2024-01-15,Piala Asia 2023,Piala Asia fase grup,Tae-Yong Shin,train
+2024-01-19_VIE,2024-01-19,Piala Asia 2023,Piala Asia fase grup,Tae-Yong Shin,train
+2024-01-24_JPN,2024-01-24,Piala Asia 2023,Piala Asia fase grup,Tae-Yong Shin,train
+2024-01-28_AUS,2024-01-28,Piala Asia 2023,Piala Asia 16 besar,Tae-Yong Shin,train
+2024-03-21_VIE,2024-03-21,Kualifikasi Piala Dunia 2026,Kualifikasi R2,Tae-Yong Shin,train
+2024-03-26_VIE,2024-03-26,Kualifikasi Piala Dunia 2026,Kualifikasi R2,Tae-Yong Shin,train
+2024-06-06_IRQ,2024-06-06,Kualifikasi Piala Dunia 2026,Kualifikasi R2,Tae-Yong Shin,train
+2024-06-11_PHI,2024-06-11,Kualifikasi Piala Dunia 2026,Kualifikasi R2,Tae-Yong Shin,train
+2024-09-05_KSA,2024-09-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,Tae-Yong Shin,val
+2024-09-10_AUS,2024-09-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,Tae-Yong Shin,val
+2024-10-10_BHR,2024-10-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,Tae-Yong Shin,val
+2024-10-15_CHN,2024-10-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,Tae-Yong Shin,val
+2024-11-15_JPN,2024-11-15,Kualifikasi Piala Dunia 2026,Kualifikasi R3,Tae-Yong Shin,test
+2024-11-19_KSA,2024-11-19,Kualifikasi Piala Dunia 2026,Kualifikasi R3,Tae-Yong Shin,test
+2025-03-20_AUS,2025-03-20,Kualifikasi Piala Dunia 2026,Kualifikasi R3,Patrick Kluivert,test
+2025-03-25_BHR,2025-03-25,Kualifikasi Piala Dunia 2026,Kualifikasi R3,Patrick Kluivert,test
+2025-06-05_CHN,2025-06-05,Kualifikasi Piala Dunia 2026,Kualifikasi R3,Patrick Kluivert,test
+2025-06-10_JPN,2025-06-10,Kualifikasi Piala Dunia 2026,Kualifikasi R3,Patrick Kluivert,test
+2025-10-08_KSA,2025-10-08,Kualifikasi Piala Dunia 2026,Kualifikasi R4,Patrick Kluivert,test
+2025-10-11_IRQ,2025-10-11,Kualifikasi Piala Dunia 2026,Kualifikasi R4,Patrick Kluivert,test
