@@ -1,0 +1,6 @@
+match_id,aktual,Heuristik_skor,Heuristik_pred,MLP_skor_rata2,MLP_pred_seed_starter,GCN weighted_skor_rata2,GCN weighted_pred_seed_starter,prior_starts,starts_last_5,started_last_match,coach_prior_starts
+2024-11-15_JPN,0,0.75,1,0.535,1,0.289,0,9.0,2.0,0.0,9.0
+2024-11-19_KSA,1,0.692,1,0.443,0,0.478,4,9.0,1.0,0.0,9.0
+2025-03-20_AUS,1,0.714,1,0.693,5,0.412,2,10.0,2.0,1.0,0.0
+2025-03-25_BHR,1,0.733,1,0.728,5,0.45,2,11.0,2.0,1.0,1.0
+2025-06-10_JPN,0,0.75,1,0.688,4,0.396,2,12.0,3.0,0.0,2.0

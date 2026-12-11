@@ -1,0 +1,5 @@
+,macro_f1,macro_f1,accuracy,accuracy,p_at_11,p_at_11,roc_auc,roc_auc,f1_0,f1_0,f1_1,f1_1
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,
+GCN weighted,0.625,0.076,0.643,0.055,0.702,0.026,0.721,0.025,0.667,0.048,0.583,0.159
+GCN tanpa edge (kontrol),0.688,0.024,0.689,0.023,0.693,0.008,0.75,0.011,0.667,0.034,0.708,0.016

@@ -2,7 +2,7 @@
 
 Proyek UAS Graf Sains Data. Notebook 01 sampai 04 sudah lengkap di repo ini. Notebook 05 (Neo4j) bersifat opsional dan belum diunggah.
 
-Dokumentasi ini merangkum seluruh alur kerja proyek mulai dari akuisisi data FIFA Match Centre, eksplorasi dan pembagian data kronologis, pemodelan knowledge graph dan graf temporal co-starting, eksperimen model (Heuristik, MLP, dan GCN beserta *ablation*), hingga integrasi database graf Neo4j.
+Dokumentasi ini merangkum seluruh alur kerja proyek mulai dari akuisisi data FIFA Match Centre, eksplorasi dan pembagian data kronologis, pemodelan knowledge graph dan graf temporal co-starting, eksperimen model (Heuristik, MLP, dan GCN weighted beserta kontrol GCN tanpa edge), hingga integrasi database graf Neo4j.
 
 ---
 
@@ -102,7 +102,7 @@ Menghasilkan **551 baris node** dan **2.735 baris edge tak berarah** di seluruh 
 ## 5. Eksperimen Model dan Hasil (`notebooks/04_...`)
 
 ### Model dan Protokol Pelatihan
-Model yang dibandingkan adalah **Heuristik** (`prior_start_rate`, disertai *sanity check* kelas mayoritas), **MLP**, dan **GCN** (termasuk varian *ablation* GCN unweighted dan GCN tanpa edge).
+Tiga pendekatan yang dibandingkan adalah **Heuristik** (`prior_start_rate`), **MLP**, dan **GCN weighted**. **GCN tanpa edge** dijalankan sebagai kontrol untuk melihat apakah perbedaan kinerja berasal dari edge atau dari arsitektur.
 
 - **Pencegahan leakage:** `StandardScaler` di-fit hanya pada data train. Snapshot test memakai skema *walk-forward* (riwayat laga test yang sudah lewat boleh memperbarui fitur/edge laga berikutnya tanpa melatih ulang bobot model).
 - **Arsitektur setara:** 2 lapis transformasi (`Linear` untuk MLP / `GCNConv` untuk GCN) dengan 32 unit tersembunyi, ReLU, dropout 0,3, dan 1 logit output. Optimizer Adam (`lr = 0.01`, `weight_decay = 5e-4`), early stopping berdasarkan validation loss (`patience = 30`), threshold dipilih dari Macro F1 validation.
@@ -112,22 +112,13 @@ Model yang dibandingkan adalah **Heuristik** (`prior_start_rate`, disertai *sani
 
 | Model | Macro F1 | Accuracy | ROC-AUC | Precision@11 | F1 Non-starter | F1 Starter |
 |---|---|---|---|---|---|---|
-| Mayoritas (non-starter) | 0,343 | 0,522 | 0,562* | 0,523* | 0,686 | 0,000 |
 | **Heuristik (`prior_start_rate`)** | **0,701** | **0,701** | 0,715 | 0,670 | **0,709** | 0,693 |
-| Ablation: GCN tanpa edge | 0,688 $\pm$ 0,024 | 0,689 $\pm$ 0,023 | **0,750 $\pm$ 0,011** | 0,693 $\pm$ 0,008 | 0,667 $\pm$ 0,034 | **0,708 $\pm$ 0,016** |
+| Kontrol: GCN tanpa edge | 0,688 $\pm$ 0,024 | 0,689 $\pm$ 0,023 | **0,750 $\pm$ 0,011** | 0,693 $\pm$ 0,008 | 0,667 $\pm$ 0,034 | **0,708 $\pm$ 0,016** |
 | MLP | 0,673 $\pm$ 0,016 | 0,675 $\pm$ 0,015 | 0,738 $\pm$ 0,010 | 0,698 $\pm$ 0,006 | 0,651 $\pm$ 0,032 | 0,694 $\pm$ 0,013 |
 | GCN weighted | 0,625 $\pm$ 0,076 | 0,643 $\pm$ 0,055 | 0,721 $\pm$ 0,025 | **0,702 $\pm$ 0,026** | 0,667 $\pm$ 0,048 | 0,583 $\pm$ 0,159 |
-| Ablation: GCN unweighted | 0,524 $\pm$ 0,095 | 0,575 $\pm$ 0,052 | 0,684 $\pm$ 0,020 | 0,682 $\pm$ 0,025 | 0,626 $\pm$ 0,056 | 0,422 $\pm$ 0,242 |
-
-*\*Untuk baseline mayoritas, ROC-AUC dan Precision@11 tidak bermakna karena skor konstan.*
-
-### Interval Kepercayaan Bootstrap 95% (2.000 Resampling per Laga Test, Seed 0)
-- **Heuristik (`prior_start_rate`):** 0,701 `[0,619 – 0,782]`
-- **MLP:** 0,665 `[0,593 – 0,738]`
-- **GCN weighted:** 0,514 `[0,428 – 0,603]`
 
 ### Ringkasan Temuan Eksperimen
-1. **Belum ada model yang melampaui heuristik** pada Macro F1 (0,701), dan interval bootstrap antara heuristik dan MLP saling tumpang tindih lebar karena jumlah laga test kecil (8 laga).
+1. **Belum ada model yang melampaui heuristik** pada Macro F1 (0,701). Selisih dengan MLP kecil dan belum bisa dianggap bermakna karena laga test hanya 8.
 2. **Struktur graf belum terbukti membantu:** menghapus seluruh edge (*GCN tanpa edge*) justru meningkatkan Macro F1 dibanding *GCN weighted*. Homophily yang lemah (0,09 di atas acak), rotasi skuad di era Kluivert, serta ukuran validation yang kecil (4 laga) membuat agregasi tetangga dan pemilihan threshold kurang stabil.
 3. **Peringkat skor (tanpa threshold):** pada Precision@11, *GCN weighted* (0,702) dan *MLP* (0,698) sedikit di atas heuristik (0,670).
 4. **Analisis Marselino (5 laga test: 3 starter, 2 non-starter):**
@@ -193,7 +184,7 @@ notebooks/
   01_DataAcquisition_Timnas.ipynb   Akuisisi data FIFA Match Centre, resolusi ID, validasi, audit pilot AFC
   02_EDA.ipynb                      EDA dan analisis cold start (tanpa split)
   03_Knowledge_Graph.ipynb          Split kronologis, knowledge graph, snapshot temporal + 14 fitur, tes anti-leakage
-  04_Modeling_Evaluation.ipynb      Heuristik, MLP, GCN weighted, eksperimen tambahan, bootstrap CI, analisis Marselino
+  04_Modeling_Evaluation.ipynb      Heuristik, MLP, GCN weighted, kontrol GCN tanpa edge, analisis Marselino
 
 data/
   pilot/                timnas_pilot_afc.csv (transkripsi manual PDF AFC, khusus audit)
@@ -205,13 +196,11 @@ data/
 
 figures/                komposisi_roster.png, marselino_status.png (02); ontologi_kg.png,
                         statistik_snapshot.png, heatmap_jpn_2024.png, ego_marselino_radial.png,
-                        bar_costarting_marselino.png (03); perbandingan_model.png,
-                        perbandingan_semua_model.png, confusion_matrix.png,
+                        bar_costarting_marselino.png (03); perbandingan_model.png, confusion_matrix.png,
                         marselino_test_scores.png (04)
 measure/                graph_stats_per_snapshot.csv, marselino_costarting.csv (03);
                         test_metrics_summary.csv, test_metrics_per_seed.csv,
-                        test_metrics_tambahan.csv, training_history.csv,
-                        bootstrap_ci_macro_f1.csv (04)
+                        test_metrics_kontrol.csv, training_history.csv (04)
   predictions/          test_predictions_seed0.csv, marselino_test.csv (04)
 checkpoints/            Bobot model PyTorch per seed (dibuat notebook 04)
 ```
