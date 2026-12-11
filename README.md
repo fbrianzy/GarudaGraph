@@ -217,7 +217,7 @@ outputs/
   predictions/          test_predictions_seed0.csv, marselino_test.csv
   checkpoints/          Bobot model PyTorch per seed (masuk .gitignore, tidak dibagikan)
 
-docs/                   STATUS.md, neo4j_queries.cypher
+docs/                   neo4j_queries.cypher
 feasibility_report.md   Ringkasan hasil studi kelayakan dan keputusan desain
 ```
 
