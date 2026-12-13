@@ -1,9 +1,8 @@
 # Prediksi Status Starter Pemain Timnas Indonesia Menggunakan Graph Convolutional Network Berbasis Graf Co-Starting Temporal: Studi Kasus Marselino Ferdinan
 
-Proyek UAS Graf Sains Data. Notebook 01 sampai 04 sudah lengkap di repo ini. Notebook 05 (Neo4j) bersifat opsional dan belum diunggah.
+Proyek UAS Graf Sains Data. Notebook 01 sampai 04 sudah lengkap di repo ini.
 
-Dokumentasi ini merangkum seluruh alur kerja proyek mulai dari akuisisi data FIFA Match Centre, eksplorasi dan pembagian data kronologis, pemodelan knowledge graph dan graf temporal co-starting, eksperimen model (Heuristik, MLP, dan GCN weighted beserta kontrol GCN tanpa edge), hingga integrasi database graf Neo4j.
-
+Dokumentasi ini merangkum seluruh alur kerja proyek mulai dari akuisisi data FIFA Match Centre, eksplorasi dan pembagian data kronologis, pemodelan knowledge graph dan graf temporal co-starting, eksperimen model (Heuristik, MLP, dan GCN weighted beserta kontrol GCN tanpa edge).
 ---
 
 ## 1. Rumusan Masalah
@@ -128,20 +127,7 @@ Tiga pendekatan yang dibandingkan adalah **Heuristik** (`prior_start_rate`), **M
 
 ---
 
-## 6. Integrasi Knowledge Graph ke Neo4j (`notebooks/05_...`, opsional, belum ada di repo ini)
-
-Notebook 05 memuat `kg_triples.csv` ke Neo4j Community (versi teruji 5.26.34) khusus untuk **penyimpanan, audit, dan eksplorasi query Cypher** (bukan input training GNN agar tidak terjadi leakage).
-
-- **Data termuat & tervalidasi 100% terhadap CSV:** 54 node `Player`, 24 `Match`, 9 `Opponent`, 4 `Position`, 2 `Competition`, 2 `Coach`, 941 relasi inti, ditambah **1.320 relasi turunan `CO_STARTED`** (24 laga $\times$ 55 pasangan starter).
-- **Eksplorasi Cypher utama:**
-  1. **Top starter keseluruhan:** Rizky Ridho (17/23, rasio 0,74), Jay Idzes (15/16, 0,94), Rafael Struick (15/21, 0,71), Justin Hubner (14/15, 0,93), Thom Haye (12/15, 0,80), Marselino Ferdinan (12/17, 0,71).
-  2. **Riwayat Marselino per tahap & pelatih:** 8/8 starter bersama Shin Tae-yong di Piala Asia dan Kualifikasi R2, turun menjadi 2/6 di R3 bersama Shin, lalu 2/3 bersama Kluivert di R3.
-  3. **Verifikasi silang co-starting:** query Cypher dengan filter `m.date < date('2024-11-15')` menghasilkan 22 rekan dengan total bobot 90 — **identik** dengan perhitungan pandas di notebook 03.
-  4. **Pasangan starter tersering (seluruh 24 laga):** Jay Idzes–Calvin Verdonk, Marselino–Justin Hubner, Rizky Ridho–Justin Hubner, dan Thom Haye–Jay Idzes (masing-masing 11 laga bersama).
-
----
-
-## 7. Daftar Istilah
+## 6. Daftar Istilah
 
 **Status pemain di satu laga**
 
@@ -177,7 +163,7 @@ Notebook 05 memuat `kg_triples.csv` ke Neo4j Community (versi teruji 5.26.34) kh
 
 ---
 
-## 8. Struktur Folder
+## 7. Struktur Folder
 
 ```text
 notebooks/
@@ -207,11 +193,11 @@ checkpoints/            Bobot model PyTorch per seed (dibuat notebook 04)
 
 ---
 
-## 9. Cara Menjalankan
+## 8. Cara Menjalankan
 
 ### Prasyarat & Lingkungan Teruji
 - Python `3.11.0`
-- Pustaka teruji: `pandas 2.2.1`, `numpy 1.26.4`, `networkx 3.4.2`, `matplotlib 3.7.5`, `scikit-learn 1.6.1`, `torch 2.6.0`, `torch-geometric 2.6.1`, `requests 2.32.5`, `neo4j 6.4.1`.
+- Pustaka teruji: `pandas 2.2.1`, `numpy 1.26.4`, `networkx 3.4.2`, `matplotlib 3.7.5`, `scikit-learn 1.6.1`, `torch 2.6.0`, `torch-geometric 2.6.1`, `requests 2.32.5`.
 
 ### Langkah Eksekusi
 1. Instal dependensi (pakai [uv](https://docs.astral.sh/uv/)):
@@ -223,25 +209,6 @@ checkpoints/            Bobot model PyTorch per seed (dibuat notebook 04)
 2. Jalankan notebook di folder `notebooks/` secara berurutan dari **01 sampai 04**:
    - Notebook 01 akan mengambil data dari API FIFA apabila `data/raw/fifa/` masih kosong (butuh internet, sekitar 2 menit dengan jeda 4 detik per request).
    - Notebook 04 melatih seluruh model pada CPU dalam beberapa menit.
-3. **Notebook 05 (opsional, butuh Docker & Neo4j, belum ada di repo ini)**:
-   - Salin `.env.example` menjadi `.env` di root proyek dan isi kredensial (file `.env` masuk `.gitignore`):
-     ```env
-     NEO4J_URI=bolt://localhost:7687
-     NEO4J_USER=neo4j
-     NEO4J_PASSWORD=<password>
-     ```
-   - Jalankan container Neo4j **dengan batas memori 1 GB** agar tidak membebani RAM laptop:
-     ```bash
-     docker run -d --name neo4j-timnas --memory 1g \
-       -p 127.0.0.1:7474:7474 -p 127.0.0.1:7687:7687 \
-       -e NEO4J_AUTH=neo4j/<password> \
-       -e NEO4J_server_memory_heap_max__size=512m \
-       -e NEO4J_server_memory_pagecache_size=128m \
-       -v neo4j-timnas-data:/data \
-       neo4j:5-community
-     ```
-   - Buka Neo4j Browser di `http://localhost:7474` dan jalankan notebook 05. Contoh query tambahan tersedia di `docs/neo4j_queries.cypher`.
-   - Setelah selesai, hentikan container dengan `docker stop neo4j-timnas` (dan nyalakan lagi nanti dengan `docker start neo4j-timnas`).
 
 ---
 
