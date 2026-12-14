@@ -3,6 +3,7 @@
 Proyek UAS Graf Sains Data. Notebook 01 sampai 04 sudah lengkap di repo ini.
 
 Dokumentasi ini merangkum seluruh alur kerja proyek mulai dari akuisisi data FIFA Match Centre, eksplorasi dan pembagian data kronologis, pemodelan knowledge graph dan graf temporal co-starting, eksperimen model (Heuristik, MLP, dan GCN weighted beserta kontrol GCN tanpa edge).
+
 ---
 
 ## 1. Rumusan Masalah
@@ -89,9 +90,8 @@ Menghasilkan **551 baris node** dan **2.735 baris edge tak berarah** di seluruh 
 - **Konteks kompetisi & pelatih:** `comp_prior_starts`, `coach_prior_starts`.
 - **Status pemain baru & posisi historis:** `cold_start`, `pos_GK`, `pos_DF`, `pos_MF`, `pos_FW` (posisi yang tercatat pada laga target tidak dipakai untuk mencegah *leakage*).
 
-### 4.3 Tes Otomatis Anti-Leakage & Statistik Graf
+### 4.3 Tes Anti-Leakage & Statistik Graf
 - **Tes A (cutoff waktu):** mengacak label, status sub, dan posisi pada laga target beserta seluruh laga sesudahnya menghasilkan snapshot yang identik.
-- **Tes B & C (bobot & node terisolasi):** diverifikasi dengan *fixture* sintetis bahwa bobot co-starting tidak terhitung ganda dan pemain baru tanpa edge tetap hadir di tabel node.
 - **Node terisolasi:** rata-rata 31% di train, 12% di validation, dan 18% di test (tertinggi 30% pada laga perdana Kluivert vs Australia, 20 Mar 2025).
 - **Homophily label (analisis pascalaga):** pada 20 dari 23 snapshot yang memiliki edge, proporsi edge starter–starter berada di atas harapan acak, tetapi selisihnya kecil (rata-rata 0,09).
 - **Ego network Marselino (sebelum 15 Nov 2024):** terhubung ke 22 rekan starter dengan total bobot 90 (terkuat: Justin Hubner 9 laga, Rafael Struick 8, Rizky Ridho 7, Ernando Ari 7). Sebanyak 19 dari 22 rekan (bobot 82/90) masih muncul di periode test.
@@ -212,7 +212,7 @@ checkpoints/            Bobot model PyTorch per seed (dibuat notebook 04)
 
 ---
 
-## 10. Keterbatasan dan Yang Belum Dikerjakan
+## 9. Keterbatasan dan Yang Belum Dikerjakan
 
 ### Keterbatasan Teknis Saat Ini
 - Ukuran dataset kecil (24 laga; hanya 4 laga validation dan 8 laga test), sehingga pemilihan checkpoint/threshold sensitif dan selisih antarmodel belum signifikan secara statistik.
