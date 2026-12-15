@@ -218,8 +218,3 @@ checkpoints/            Bobot model PyTorch per seed (dibuat notebook 04)
 - Ukuran dataset kecil (24 laga; hanya 4 laga validation dan 8 laga test), sehingga pemilihan checkpoint/threshold sensitif dan selisih antarmodel belum signifikan secara statistik.
 - Pergantian pelatih dari Shin Tae-yong ke Patrick Kluivert di tengah periode test serta tingginya rotasi pemain baru (*cold start*) melemahkan relevansi riwayat *co-starting* lama.
 - Perbedaan ukuran roster FIFA (23 pemain) vs PDF AFC (26 pemain) pada 4 laga Piala Asia 2023.
-
-### Daftar Tugas yang Belum Dikerjakan
-- Pengecekan kebaruan topik di repositori kompetisi.
-- Penyusunan laporan kemajuan, laporan akhir, `DATA_CARD`, dan `AI_USAGE`.
-- Persetujuan judul dan sumber data FIFA oleh dosen, pelengkapan identitas anggota, repositori GitHub, serta formulir penggunaan AI.
